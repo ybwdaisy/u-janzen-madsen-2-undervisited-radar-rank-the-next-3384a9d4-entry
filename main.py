@@ -58,7 +58,7 @@ import sys
 # Fitted piecewise-linear curves (x, y), from the public practice
 # snapshots.  See the module docstring for what each one means.
 BASE_OLD = [(-0.05, 0.50), (0.0, 0.90), (0.03, 1.00), (0.07, 1.35),
-            (0.12, 1.95), (0.20, 2.60), (0.30, 3.00), (0.35, 0.60),
+            (0.12, 1.95), (0.20, 2.60), (0.30, 3.15), (0.35, 0.60),
             (0.60, 0.40)]
 BASE_YOUNG = [(-0.05, 0.50), (0.0, 0.90), (0.03, 1.00), (0.07, 1.40),
               (0.12, 2.00), (0.20, 2.60), (0.35, 2.80), (0.60, 2.20)]
@@ -72,7 +72,7 @@ WEEK_ELIGIBLE = [(1.40, 0.42), (1.65, 0.58), (1.90, 0.85), (2.20, 1.10),
                  (2.50, 1.50), (2.80, 1.90)]
 
 PICK_THRESHOLD = 0.7        # predicted gain / gap needed to list a game
-WEAK_WEEK_FACTOR = 0.62     # below this week factor the week is suspect
+WEAK_WEEK_FACTOR = 0.64     # below this week factor the week is suspect
 WEAK_WEEK_THRESHOLD = 1.15  # stricter bar inside a suspect week
 NEW_GAME_BASE = 2.2         # base multiplier for a 1-active-day game
 MAX_PICKS = 10
